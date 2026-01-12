@@ -1,0 +1,2 @@
+## Wiki Intro
+Welcome to the Wiki Page for the Cecil Libraries Project called Cecil Bridge, it enables cross communication between .NET versions. This Wiki will be split into 3 sections; Documentation, FAQ, and Licensing and Attributions. You are currently on the Homepage of the Wiki.
